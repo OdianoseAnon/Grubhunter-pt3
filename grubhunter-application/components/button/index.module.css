@@ -1,0 +1,64 @@
+.root {
+  align-items: center;
+  border-radius: 5px;
+  color: #1d1f21;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 500;
+  height: 35px;
+  letter-spacing: 0;
+  margin: 0;
+  overflow: hidden;
+  place-content: flex-start;
+  position: relative;
+  white-space: nowrap;
+}
+
+.root > a, .root > span {
+  padding: 0 1rem;
+  white-space: nowrap;
+}
+
+.root {
+  transition: border-color 0.25s ease-in, background-color 0.25s ease-in, color 0.25s ease-in;
+  will-change: border-color, background-color, color;
+}
+
+.default {
+  background-color: transparent;
+  border: 1px solid transparent;
+}
+
+.default:hover {
+  border: 1px solid #dbd8e3;
+}
+
+.blue {
+  background-color: rgba(0, 118, 255, 0.9);
+  border: 1px solid rgba(0, 118, 255, 0.9);
+  color: #fff;
+}
+
+.blue:hover {
+  background-color: transparent;
+  border: 1px solid #1d1f21;
+  color: #1d1f21;
+}
+
+.outline {
+  background-color: transparent;
+  border: 1px solid #dbd8e3;
+}
+
+.outline:hover {
+  background-color: transparent;
+  border: 1px solid rgba(0, 118, 255, 0.9);
+  color: rgba(0, 118, 255, 0.9);
+}
+
+.disabled {
+  background-color: transparent;
+  border: 1px solid #dbd8e3;
+  color: #dbd8e3;
+  cursor: not-allowed;
+}
